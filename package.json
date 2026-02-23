@@ -1,0 +1,32 @@
+{
+  "name": "king-county-metro-tracker",
+  "version": "1.0.0",
+  "description": "Live King County Metro bus tracking with GTFS-Realtime vehicle positions and static route shapes",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "gtfs",
+    "gtfs-realtime",
+    "king-county",
+    "metro",
+    "bus-tracking",
+    "leaflet",
+    "openstreetmap"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "gtfs-realtime-bindings": "^0.0.7",
+    "dotenv": "^16.0.3",
+    "axios": "^1.3.4",
+    "csv-parse": "^5.4.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}

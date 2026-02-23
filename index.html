@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>King County Metro Bus Tracker</title>
+  
+  <!-- Leaflet CSS from CDN -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Full-screen map container -->
+  <div id="map"></div>
+  
+  <!-- Status panel -->
+  <div id="status-panel" class="status-panel">
+    <div class="status-header">
+      <h2>🚌 Metro Bus Tracker</h2>
+      <button id="toggle-panel" class="toggle-btn">−</button>
+    </div>
+    <div class="status-content">
+      <div class="status-item">
+        <span class="label">Buses:</span>
+        <span id="bus-count" class="value">—</span>
+      </div>
+      <div class="status-item">
+        <span class="label">Routes:</span>
+        <span id="route-count" class="value">—</span>
+      </div>
+      <div class="status-item">
+        <span class="label">Updated:</span>
+        <span id="last-update" class="value">—</span>
+      </div>
+      <div class="status-item">
+        <span class="label">Refresh:</span>
+        <span id="refresh-interval" class="value">12s</span>
+      </div>
+      <hr />
+      <div class="status-item">
+        <input type="checkbox" id="show-routes" checked />
+        <label for="show-routes">Show Routes</label>
+      </div>
+      <div class="status-item">
+        <input type="checkbox" id="show-buses" checked />
+        <label for="show-buses">Show Buses</label>
+      </div>
+      <div class="status-item">
+        <input type="checkbox" id="auto-refresh" checked />
+        <label for="auto-refresh">Auto Refresh</label>
+      </div>
+      <hr />
+      <button id="refresh-btn" class="refresh-btn">Refresh Now</button>
+    </div>
+  </div>
+
+  <!-- Leaflet JS from CDN -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  
+  <!-- Main application -->
+  <script src="js/main.js"></script>
+</body>
+</html>

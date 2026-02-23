@@ -1,0 +1,8 @@
+This is a placeholder directory for images.
+
+You can add bus icons, logo images, or other assets here.
+
+Example files:
+- bus-icon.png
+- metro-logo.png
+- map-background.png

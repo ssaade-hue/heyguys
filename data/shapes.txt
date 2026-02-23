@@ -1,0 +1,10 @@
+# Sample GTFS shapes data
+# Download full data from: https://www.kingcounty.gov/depts/transportation/metro/GTFS.page
+# This is a placeholder - add actual shapes.txt here
+
+shape_id,shape_pt_lat,shape_pt_lon,shape_pt_sequence,shape_dist_traveled
+# shape_id: unique identifier for the route shape
+# shape_pt_lat: latitude of the point
+# shape_pt_lon: longitude of the point
+# shape_pt_sequence: sequence number (ascending order)
+# shape_dist_traveled: distance along shape from start (optional)

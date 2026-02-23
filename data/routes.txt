@@ -1,0 +1,12 @@
+# Sample GTFS routes data
+# Download full data from: https://www.kingcounty.gov/depts/transportation/metro/GTFS.page
+# This is a placeholder - add actual routes.txt here
+
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color,shape_id
+# route_id: unique identifier for the route
+# agency_id: id of the transit agency
+# route_short_name: short name (e.g., "1", "2", "40")
+# route_long_name: full name of the route
+# route_type: 3 = bus
+# route_color: hex color for the route (without #)
+# shape_id: reference to shapes.txt
